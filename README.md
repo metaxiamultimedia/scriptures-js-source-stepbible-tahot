@@ -1,7 +1,5 @@
 # @metaxia/scriptures-source-stepbible-tahot
 
-It is a data source for [GematriaBible.com](https://gematriabible.com) — an interlinear Bible with gematria values and Strong's numbers.
-
 [STEPBible](https://www.stepbible.org/)'s **TAHOT** (Translators Amalgamated Hebrew OT) for use with
 [@metaxia/scriptures](https://github.com/metaxiamultimedia/scriptures-js): every word of the Hebrew Old
 Testament with STEPBible's own disambiguated Strong's tags (dStrong) for its prefixes, root and suffixes,
@@ -39,7 +37,7 @@ resolveAugmentedStrong('H1540', 'Deut.29.28', 1); // { dStrong: 'H1540H', via: '
 
 - `data/stepbible-tahot/<Book>/<hebrewChapter>.json`: TAHOT words keyed by Hebrew verse number, in
   file order. Book codes are OSIS (`Gen`, `Exod`, ..., `Ps`, ..., `Mal`). Each word (`TahotWord`) has
-  every TAHOT column except "Conjoin word" (not yet implemented by STEPBible) and "Expanded Strong tags"
+  every TAHOT column except "Conjoin word" (empty upstream) and "Expanded Strong tags"
   (the dStrongs again with lexicon glosses): reference, word number (`word`, as written, e.g. `"08"`, or
   `"0501"` for words TAHOT adds from the LXX), text type (`L`, `Q(K)`, `X`, ...), Hebrew,
   transliteration, translation, dStrongs (as written and split into `prefixes`, `roots`, `suffixes`,
@@ -67,7 +65,7 @@ Pinned: STEPBible-Data `be4191f0082aeedddb0eff0c02c966292b2bd641`; STEPBible/ste
 ## License & attribution
 
 - **Code:** MIT.
-- **TAHOT data:** **CC BY 4.0**, not relicensed. Data created by [STEPBible.org](https://www.stepbible.org/)
+- **TAHOT data:** **CC BY 4.0**. Data created by [STEPBible.org](https://www.stepbible.org/)
   based on work at Tyndale House, Cambridge.
   Source: <https://github.com/STEPBible/STEPBible-Data>. Please send data corrections to STEPBible.
 - **augmented_strongs data:** BSD 3-Clause, © 2012 STEPBible. Source: <https://github.com/STEPBible/step>.

@@ -7,8 +7,8 @@
  *   data/stepbible-tahot/<Book>/<hebrewChapter>.json   words keyed by Hebrew verse
  *   data/stepbible-augmented-strongs.json              Hebrew entries of augmented_strongs.txt
  *
- * Every word row is kept, with every column except "Conjoin word" (not yet
- * implemented by STEPBible) and "Expanded Strong tags" (a copy of the dStrongs
+ * Every word row is kept, with every column except "Conjoin word" (empty
+ * upstream) and "Expanded Strong tags" (a copy of the dStrongs
  * with glosses, which belong to the lexicon).
  *
  * Usage: npm run import

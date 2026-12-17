@@ -3,6 +3,7 @@ node_modules/
 
 # Build output
 dist/
+*.tgz
 
 # Source TSV files (downloaded during import)
 source/
@@ -24,3 +25,7 @@ npm-debug.log*
 # Test coverage
 coverage/
 __pycache__/
+
+# Environment
+.env
+.env.*

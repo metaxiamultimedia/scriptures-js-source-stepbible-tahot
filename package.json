@@ -1,6 +1,6 @@
 {
   "name": "@metaxia/scriptures-source-stepbible-tahot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tagged Hebrew Old Testament data from STEPBible TAHOT for @metaxia/scriptures. Every OT word with its disambiguated Strong's tags.",
   "type": "module",
   "publishConfig": {
@@ -42,16 +42,19 @@
   "license": "(MIT AND CC-BY-4.0 AND BSD-3-Clause)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/metaxiamultimedia/scriptures-js-source-stepbible-tahot"
+    "url": "git+https://github.com/metaxiamultimedia/scriptures-js-source-stepbible-tahot.git"
   },
   "bugs": {
     "url": "https://github.com/metaxiamultimedia/scriptures-js-source-stepbible-tahot/issues"
   },
   "homepage": "https://github.com/metaxiamultimedia/scriptures-js-source-stepbible-tahot#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "devDependencies": {
-    "@types/node": "^20.0.0",
-    "tsx": "^4.7.0",
-    "typescript": "^5.3.0",
-    "vitest": "^4.0.0"
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.0"
   }
 }

@@ -1,6 +1,6 @@
 This package is licensed in three parts:
 - Code: MIT License (below)
-- TAHOT data (data/stepbible-tahot): CC BY 4.0 (not relicensed)
+- TAHOT data (data/stepbible-tahot): CC BY 4.0
 - augmented_strongs data (data/stepbible-augmented-strongs.json): BSD 3-Clause, STEPBible
 
 --------------------------------------------------------------------------------
